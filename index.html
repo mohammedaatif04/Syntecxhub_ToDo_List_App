@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List App | Syntecxhub Task</title>
+  <!-- Google Fonts for modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="todo-container">
+    <!-- Header Section -->
+    <header class="todo-header">
+      <h1>My Tasks 📝</h1>
+      <p>Organize your day efficiently</p>
+    </header>
+
+    <!-- Progress Indicator -->
+    <div class="progress-section">
+      <div class="progress-text">
+        <span>Progress</span>
+        <span id="progress-percent">0%</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- Input Form -->
+    <form id="todo-form" class="input-form">
+      <input 
+        type="text" 
+        id="todo-input" 
+        placeholder="Add a new task..." 
+        autocomplete="off" 
+        required 
+      />
+      <button type="submit" class="add-btn" aria-label="Add Task">
+        <span>➕</span> Add
+      </button>
+    </form>
+
+    <!-- Filter Buttons -->
+    <div class="filter-container">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="todo-list" class="todo-list">
+      <!-- Tasks rendered via JavaScript -->
+    </ul>
+
+    <!-- Empty State Message -->
+    <div id="empty-state" class="empty-state hidden">
+      <span>🎉</span>
+      <p>No tasks found. Add one above!</p>
+    </div>
+
+    <!-- Footer Stats & Actions -->
+    <footer class="todo-footer">
+      <span id="task-counter">0 tasks remaining</span>
+      <button id="clear-completed-btn" class="clear-btn hidden">Clear Completed</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
